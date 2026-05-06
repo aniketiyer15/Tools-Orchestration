@@ -1,0 +1,62 @@
+# STRUCTURED RADIOLOGY REPORT TEMPLATE: CT NECK WITH CONTRAST
+
+[PATIENT INFORMATION]
+- Name:
+- Age / Sex:
+- Medical Record Number:
+- Date of Examination:
+- Referring Physician:
+
+[EXAMINATION]
+- CT Neck with Intravenous Contrast
+
+[CLINICAL INDICATION]
+- [e.g., Oropharyngeal mass, Dysphagia, or Suspected squamous cell carcinoma]
+
+[TECHNIQUE]
+- Contrast-enhanced CT images of the neck were obtained from the skull base to the thoracic inlet following intravenous contrast administration.
+- Axial images with multiplanar sagittal and coronal reconstructions were reviewed.
+- Slice thickness: [Insert Value]
+
+[FINDINGS]
+
+1. PRIMARY TUMOR (OROPHARYNX)
+- Subsite: [Select: Palatine tonsil, Base of tongue, Posterior pharyngeal wall, or Soft palate]
+- Size: [Length] x [Width] x [Height] cm (AP x transverse x craniocaudal)
+- Enhancement Pattern: [e.g., Heterogeneous enhancement]
+- Margins/Invasion: [Describe tumor margins and any local invasion]
+
+2. LOCAL TUMOR EXTENSION
+- Parapharyngeal Space: [e.g., Effacement of fat plane or early infiltration]
+- Retropharyngeal Space: [e.g., Preserved without abnormal soft tissue thickening]
+- Base of Tongue: [Describe if tumor involves the posterior aspect of the tongue base]
+- Soft Palate: [Describe if extension into the soft palate is identified]
+
+3. AIRWAY
+- Status: [e.g., Mild narrowing of the oropharyngeal airway; no critical compromise]
+
+4. CERVICAL LYMPH NODES (LEVELS I-VI)
+- Description: [Include size in short axis, presence of central necrosis, number, and laterality]
+- Extranodal Extension: [e.g., Irregular nodal margins and surrounding fat stranding]
+
+5. OTHER STRUCTURES
+- Salivary Glands: Parotid and submandibular glands appear symmetric without focal lesion.
+- Thyroid Gland: Normal in size and attenuation without suspicious nodules.
+- Vascular Structures: Carotid arteries and internal jugular veins remain patent; no evidence of vascular encasement.
+- Skull Base: No evidence of erosion or invasion.
+- Bones: No destructive osseous lesion involving the mandible or cervical spine.
+- Larynx and Hypopharynx: Appear unremarkable.
+- Paranasal Sinuses / Mastoid Air Cells: Clear.
+
+[RADIOLOGIC TNM STAGING]
+- Primary Tumor (T stage): [e.g., Compatible with T2 disease]
+- Nodes (N stage): [e.g., Consistent with N1 nodal disease]
+- Metastasis (M stage): [e.g., No distant metastatic disease identified]
+
+[IMPRESSION]
+1. [Summary of primary mass, size, and suspicion for malignancy]
+2. [Summary of cervical lymph node status and metastatic concern]
+3. [Summary of airway and vascular/bone status]
+
+[RECOMMENDATION]
+- Recommend ENT consultation and tissue biopsy for definitive diagnosis.

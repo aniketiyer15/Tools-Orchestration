@@ -1,0 +1,26 @@
+name: histopathology
+display_name: "Histopathology Analysis Agent"
+description: "Analyzes whole-slide images using handcrafted features, foundation models, and spatial analysis"
+system_prompt_file: agents/prompts/histopathology.md
+tool_categories:
+  - preprocessing
+  - handcrafted
+  - foundation
+  - spatial
+  - aggregation
+  - survival
+  - utility
+default_model: gpt-4o
+pipelines:
+  handcrafted:
+    description: "Traditional morphological feature extraction"
+    steps: [patch_extraction, tumor_detection, mitosis, tubules, nuclei, collagen, combine_features, survival_analysis]
+  foundation:
+    description: "Foundation model feature extraction and aggregation"
+    steps: [trident, mil, combine_features, survival_analysis]
+  spatial:
+    description: "Spatial TIL analysis"
+    steps: [patch_extraction, spatil, combine_features, survival_analysis]
+  virtual_mif:
+    description: "Virtual multiplex immunofluorescence prediction"
+    steps: [patch_extraction, gigatime, combine_features]

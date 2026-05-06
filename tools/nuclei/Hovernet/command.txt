@@ -1,0 +1,1 @@
+python run_infer.py --model_path=/home/user/data/hovernet/hovernet_fast_pannuke_type_tf2pytorch.tar --gpu=1 --nr_types=6 --type_info_path=/home/user/data/hovernet/type_info.json --model_mode=fast tile --input_dir=/home/user/data/hovernet/Images --output_dir=/home/user/data/hovernet/Output --draw_dot

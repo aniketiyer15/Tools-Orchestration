@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Workspaces (session data)
+workspaces/
+
+# Model weights (too large for git)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+.venv
+tools/path2space/training/logs/
+tools/miphei_vit/logs/
+tools/path2space/logs/
+
+# SLURM job logs
+*.err
+*.out
+tools/*/logs/
+
+# Legacy environment files
+environment.yml
