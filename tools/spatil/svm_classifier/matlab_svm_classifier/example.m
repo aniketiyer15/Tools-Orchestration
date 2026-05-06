@@ -1,8 +1,8 @@
-% addpath("/data/hmaurya/matlab_svm_classifier/models")
-% addpath("/data/hmaurya/matlab_svm_classifier/staining_normalization")
+% addpath("/data/<username>/matlab_svm_classifier/models")
+% addpath("/data/<username>/matlab_svm_classifier/staining_normalization")
 
 
-% super_patient_dir_path = "/home/hmaurya/emory_ts/personal_space/HMAURYA/tanmoy_vis_paper/spaTIL/wsigeneral/train/2048x2048_2048x2048";
+% super_patient_dir_path = "/home/<username>/e_ts/personal_space/<username>/paper/spaTIL/wsigeneral/train/2048x2048_2048x2048";
 % lympModel=load('models/lymp_svm_matlab_wsi.mat'); % trained models
 
 % % super_patient_dir_path has patients, each patient has images in images and masks in super_patient_dir_path/patient/hovernet_results/png
@@ -53,11 +53,11 @@
 % end
 
 % Add necessary paths
-addpath("/data/hmaurya/matlab_svm_classifier/models")
-addpath("/data/hmaurya/matlab_svm_classifier/staining_normalization")
+addpath("/data/<username>/matlab_svm_classifier/models")
+addpath("/data/<username>/matlab_svm_classifier/staining_normalization")
 
 % Base directory containing all patients
-super_patient_dir_path = "/home/hmaurya/emory_ts/personal_space/HMAURYA/tanmoy_vis_paper/spaTIL/wsigeneral/train/2048x2048_2048x2048";
+super_patient_dir_path = "/home/<username>/e_ts/personal_space/<username>/paper/spaTIL/wsigeneral/train/2048x2048_2048x2048";
 
 % Load trained lymphocyte SVM model
 lympModel = load('models/lymp_svm_matlab_wsi.mat');

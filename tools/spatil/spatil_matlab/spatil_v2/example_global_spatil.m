@@ -1,15 +1,15 @@
 clc; clear; close all;
-%addpath('/data/hmaurya/matlab_script');
-%addpath("/data/hmaurya/matlab_script/spatil_v1/libs_depen");
-%addpath("/data/hmaurya/matlab_script/libs/arch_features")
-scriptDir = '/data/hmaurya/matlab_script';
+%addpath('/data/user/matlab_script');
+%addpath("/data/user/matlab_script/spatil_v1/libs_depen");
+%addpath("/data/user/matlab_script/libs/arch_features")
+scriptDir = '/data/user/matlab_script';
 
 % Add all subdirectories to the MATLAB path
 folders = genpath(scriptDir);
 addpath(folders);
 % Define the super directory
-superDir = '/home/hmaurya/emory_ts/personal_space/HMAURYA/global_spatil';
-output_dump_dir = "/home/hmaurya/emory_ts/personal_space/HMAURYA/global_spatil/global_spatil_features";
+superDir = '/home/user/emory_ts/personal_space/USER/global_spatil';
+output_dump_dir = "/home/user/e_ts/personal_space/USER/global_spatil/global_spatil_features";
 % Get list of all patients (folders)
 patients = dir(superDir);
 patients = patients(~ismember({patients.name}, {'.', '..'})); % Remove '.' and '..'
